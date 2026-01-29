@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Coffee Menu — Responsive</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hero-section">
+    <div class="hero-bg"></div>
+    <div class="overlay"></div>
+
+    <header class="header">
+        <div class="location-box">
+            <div class="location-label">Location</div>
+            <div class="location-name">Kathmandu, Nepal</div>
+        </div>
+        <div class="search-container">
+            <span>🔍 Search coffee...</span>
+        </div>
+    </header>
+
+    <main class="content">
+        <h1 class="hero-title">
+            The best grain, the finest roast, the powerful flavor. <br>
+            Experience coffee like never before.
+        </h1>
+        <a href="#menu" class="btn-get-started">Get Started</a>
+    </main>
+</div>
+
+<main class="container">
+    <section id="menu">
+        <div class="menu-header">
+            <h2>OUR MENU</h2>
+        </div>
+
+        <div class="product-grid">
+
+            <a href="#popup-cappuccino" class="card">
+                <img src="/cappuccino with oat milk.jpg" alt="Cappuccino">
+                <div class="card-body">
+                    <div>
+                        <h3 class="card-title">Cappuccino</h3>
+                        <span class="card-subtitle">With Oat Milk</span>
+                    </div>
+                    <div class="card-price">Rs. 150</div>
+                </div>
+            </a>
+
+            <a href="#popup-cappuccino-milk" class="card">
+                <img src="/cappuccino.png" alt="Cappuccino Milk">
+                <div class="card-body">
+                    <div>
+                        <h3 class="card-title">Cappuccino</h3>
+                        <span class="card-subtitle">With Milk</span>
+                    </div>
+                    <div class="card-price">Rs. 150</div>
+                </div>
+            </a>
+
+            <a href="#popup-americano" class="card">
+                <img src="/americano.jpg" alt="Americano">
+                <div class="card-body">
+                    <div>
+                        <h3 class="card-title">Americano</h3>
+                        <span class="card-subtitle">Classic Roast</span>
+                    </div>
+                    <div class="card-price">Rs. 120</div>
+                </div>
+            </a>
+
+            <a href="#popup-latte" class="card">
+                <img src="/latte.jpg" alt="Latte">
+                <div class="card-body">
+                    <div>
+                        <h3 class="card-title">Latte</h3>
+                        <span class="card-subtitle">Creamy & Smooth</span>
+                    </div>
+                    <div class="card-price">Rs. 150</div>
+                </div>
+            </a>
+
+            <a href="#popup-espresso-classic" class="card">
+                <img src="/expresso.jpg" alt="Espresso">
+                <div class="card-body">
+                    <div>
+                        <h3 class="card-title">Classic Espresso</h3>
+                        <span class="card-subtitle">Single Shot</span>
+                    </div>
+                    <div class="card-price">Rs. 110</div>
+                </div>
+            </a>
+
+            <a href="#popup-double" class="card">
+                <img src="/expresso.jpg" alt="Double Espresso">
+                <div class="card-body">
+                    <div>
+                        <h3 class="card-title">Double Espresso</h3>
+                        <span class="card-subtitle">Strong Kick</span>
+                    </div>
+                    <div class="card-price">Rs. 130</div>
+                </div>
+            </a>
+
+        </div>
+    </section>
+</main>
+
+<div id="popup-cappuccino" class="popup">
+    <div class="popup-content">
+        <a class="popup-close" href="#menu">Close</a>
+        <div class="popup-img-col"><img src="/cappuccino with oat milk.jpg" alt="Cappuccino"></div>
+        <div class="popup-text-col">
+            <h3>Cappuccino <br>with Oat Milk</h3>
+            <p class="popup-desc">A rich espresso topped with creamy, naturally sweet oat milk foam — a smooth, dairy-free cappuccino.</p>
+            <br>
+            <p class="popup-desc">A smooth, dairy-free cappuccino made with rich espresso and creamy, naturally sweet oat milk, finished with a light, velvety foam. Perfectly balanced and comforting.</p>
+            <h3>Rs. 150</h3>
+            <a href="#popup-order" class="btn-cart">Add To Cart</a>
+        </div>
+    </div>
+</div>
+
+<div id="popup-cappuccino-milk" class="popup">
+    <div class="popup-content">
+        <a class="popup-close" href="#menu">Close</a>
+        <div class="popup-img-col"><img src="cappuccino.png" alt="Cappuccino"></div>
+        <div class="popup-text-col">
+            <h3>Cappuccino <br>with Milk</h3>
+            <p class="popup-desc">A classic cappuccino made with rich espresso and steamed milk, finished with a thick, velvety foam for a smooth, balanced taste.</p>
+            <br>
+            <p class="popup-desc">A cappuccino made with espresso and frothy warm milk, creating a smooth, creamy, and comforting classic.</p>
+            <h3>Rs. 150</h3>
+            <a href="#popup-order" class="btn-cart">Add To Cart</a>
+        </div>
+    </div>
+</div>
+
+<div id="popup-americano" class="popup">
+    <div class="popup-content">
+        <a class="popup-close" href="#menu">Close</a>
+        <div class="popup-img-col"><img src="/americano.jpg" alt="Americano"></div>
+        <div class="popup-text-col">
+            <h3>Americano</h3>
+            <p class="popup-desc">This gives it a smoother, milder flavor while keeping the rich aroma of espresso. It tastes similar to regular brewed coffee but with a slightly deeper, bolder espresso profile.</p>
+            <h3>Rs. 120</h3>
+            <a href="#popup-order" class="btn-cart">Add To Cart</a>
+        </div>
+    </div>
+</div>
+
+<div id="popup-latte" class="popup">
+    <div class="popup-content">
+        <a class="popup-close" href="#menu">Close</a>
+        <div class="popup-img-col"><img src="/latte.jpg" alt="Latte"></div>
+        <div class="popup-text-col">
+            <h3>Latte</h3>
+            <p class="popup-desc"> A comforting blend of espresso and velvety steamed milk, finished with a thin layer of foam. Creamy, smooth, and perfectly balanced for those who enjoy a soft, milky coffee experience.</p>
+            <h3>Rs. 150</h3>
+            <a href="#popup-order" class="btn-cart">Add To Cart</a>
+        </div>
+    </div>
+</div>
+
+<div id="popup-espresso-classic" class="popup">
+    <div class="popup-content">
+        <a class="popup-close" href="#menu">Close</a>
+        <div class="popup-img-col"><img src="/expresso.jpg" alt="Espresso"></div>
+        <div class="popup-text-col">
+            <h3>Classic Espresso</h3>
+            <p class="popup-desc">A concentrated shot of finely extracted coffee, rich in aroma and full-bodied in taste. Its intense flavor and smooth crema make it the purest way to experience the depth and character of premium coffee beans.</p>
+            <h3>Rs. 110</h3>
+            <a href="#popup-order" class="btn-cart">Add To Cart</a>
+        </div>
+    </div>
+</div>
+
+<div id="popup-double" class="popup">
+    <div class="popup-content">
+        <a class="popup-close" href="#menu">Close</a>
+        <div class="popup-img-col"><img src="/expresso.jpg" alt="Double Espresso"></div>
+        <div class="popup-text-col">
+            <h3>Double Espresso</h3>
+            <p class="popup-desc">Two shots of rich, finely extracted espresso in one cup, delivering an intense, bold flavor and a robust aroma. Perfect for coffee lovers who crave a stronger, more concentrated caffeine boost.</p>
+            <h3>Rs. 130</h3>
+            <a href="#popup-order" class="btn-cart">Add To Cart</a>
+        </div>
+    </div>
+</div>
+
+<div id="popup-order" class="popup">
+    <div class="order-container">
+        <a class="popup-close" href="#menu">Close</a>
+        
+        <div class="order-title">
+            Enter Details<br>To Confirm Order
+        </div>
+
+        <form action="#">
+            <div class="order-form-group">
+                <div class="order-input-wrapper">
+                    <label class="order-label">Name :</label>
+                    <input type="text" class="order-input" required>
+                </div>
+            </div>
+
+            <div class="order-form-group">
+                <div class="order-input-wrapper">
+                    <label class="order-label">Phone No:</label>
+                    <input type="tel" class="order-input" required>
+                </div>
+            </div>
+            
+            <div class="order-form-group">
+                <div class="order-input-wrapper">
+                    <label class="order-label">Address :</label>
+                    <input type="text" class="order-input" required>
+                </div>
+            </div>
+
+            <a href="#popup-success" class="btn-confirm-order">
+                Confirm Order
+            </a>
+        </form>
+    </div>
+</div>
+
+<div id="popup-success" class="popup">
+    <div class="success-container">
+        <div class="success-title">
+            Ordered<br>Successful
+        </div>
+        <a href="#menu" class="btn-back">Back</a>
+    </div>
+</div>
+
+</body>
+</html>
